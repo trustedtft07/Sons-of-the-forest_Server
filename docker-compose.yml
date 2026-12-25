@@ -1,0 +1,17 @@
+services:
+  sotf-server:
+    container_name: sotf-server
+    image: jammsen/sons-of-the-forest-dedicated-server:latest
+    restart: unless-stopped
+    network_mode: host
+    tty: true
+    stdin_open: true
+    environment:
+      PUID: 1000
+      PGID: 1000
+      ALWAYS_UPDATE_ON_START: "false"
+      SKIP_NETWORK_ACCESSIBILITY_TEST: "true"
+      FILTER_SHADER_AND_MESH_AND_WINE_DEBUG: "false"
+      WINEDLLOVERRIDES: "version=n,b"
+    volumes:
+      - ./game:/sonsoftheforest

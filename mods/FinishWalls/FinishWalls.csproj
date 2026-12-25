@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>FinishWalls</AssemblyName>
+    <RootNamespace>FinishWalls</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Version>1.0.0</Version>
+    <Authors>FinishWalls</Authors>
+    <Product>FinishWalls</Product>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GameDir Condition="'$(GameDir)' == ''">$(SOTF_GAME_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Sons Of The Forest</GameDir>
+    <RedLoaderNet6Dir Condition="'$(RedLoaderNet6Dir)' == ''">$(GameDir)\_Redloader\net6</RedLoaderNet6Dir>
+    <GameInteropDir Condition="'$(GameInteropDir)' == ''">$(GameDir)\_Redloader\Game</GameInteropDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="RedLoader">
+      <HintPath>$(RedLoaderNet6Dir)\RedLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SonsSdk">
+      <HintPath>$(RedLoaderNet6Dir)\SonsSdk.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(RedLoaderNet6Dir)\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>$(GameInteropDir)\Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons">
+      <HintPath>$(GameInteropDir)\Sons.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Construction">
+      <HintPath>$(GameInteropDir)\Sons.Construction.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Multiplayer">
+      <HintPath>$(GameInteropDir)\Sons.Multiplayer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Endnight">
+      <HintPath>$(GameInteropDir)\Endnight.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bolt">
+      <HintPath>$(GameInteropDir)\bolt.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bolt.user">
+      <HintPath>$(GameInteropDir)\bolt.user.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Bolt.Unity">
+      <HintPath>$(GameInteropDir)\Bolt.Unity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameInteropDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

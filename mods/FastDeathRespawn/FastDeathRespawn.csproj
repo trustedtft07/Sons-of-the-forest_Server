@@ -1,0 +1,78 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>FastDeathRespawn</AssemblyName>
+    <RootNamespace>FastDeathRespawn</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Version>1.2.0</Version>
+    <Authors>FastDeathRespawn</Authors>
+    <Product>FastDeathRespawn</Product>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GameDir Condition="'$(GameDir)' == ''">$(SOTF_GAME_DIR)</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Sons Of The Forest</GameDir>
+    <RedLoaderNet6Dir Condition="'$(RedLoaderNet6Dir)' == ''">$(GameDir)\_Redloader\net6</RedLoaderNet6Dir>
+    <GameInteropDir Condition="'$(GameInteropDir)' == ''">$(GameDir)\_Redloader\Game</GameInteropDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="RedLoader">
+      <HintPath>$(RedLoaderNet6Dir)\RedLoader.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SonsSdk">
+      <HintPath>$(RedLoaderNet6Dir)\SonsSdk.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(RedLoaderNet6Dir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>$(RedLoaderNet6Dir)\Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>$(GameInteropDir)\Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons">
+      <HintPath>$(GameInteropDir)\Sons.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Multiplayer">
+      <HintPath>$(GameInteropDir)\Sons.Multiplayer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Gui">
+      <HintPath>$(GameInteropDir)\Sons.Gui.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.Item">
+      <HintPath>$(GameInteropDir)\Sons.Item.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sons.StatSystem">
+      <HintPath>$(GameInteropDir)\Sons.StatSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bolt">
+      <HintPath>$(GameInteropDir)\bolt.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameInteropDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>$(GameInteropDir)\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(GameInteropDir)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

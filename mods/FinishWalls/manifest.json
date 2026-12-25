@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "FinishWalls",
+  "author": "FinishWalls",
+  "version": "1.0.0",
+  "description": "Adds the finishwalls console command to complete placed wall blueprints (or all blueprints with 'finishwalls all') in singleplayer and multiplayer.",
+  "gameVersion": "1.0.0",
+  "type": "Mod"
+}

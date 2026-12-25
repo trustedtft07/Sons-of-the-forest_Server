@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "FastDeathRespawn",
+  "author": "FastDeathRespawn",
+  "version": "1.2.0",
+  "description": "Skips death, revive, respawn wake-up, and bag pickup animations, respawns near where you died, keeps your inventory, and restores your previously held items.",
+  "gameVersion": "1.0.0",
+  "type": "Mod"
+}
