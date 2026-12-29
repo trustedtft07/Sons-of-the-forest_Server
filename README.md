@@ -13,8 +13,8 @@ Backup progress world dan file konfigurasi/mod untuk server *Sons of the Forest*
 ## Snapshot Save Saat Ini
 
 - Slot: `1` (`DedicatedServer/Multiplayer/0000000001`)
-- In-game: Day 43, `16:25`
-- Autosave server: `2026-12-28 03:39:09 WIB`
+- In-game: Day 49, `19:34`
+- Autosave server: `2026-12-29 19:49:24 WIB`
 
 ## Restore Save ke Server
 
